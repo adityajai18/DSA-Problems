@@ -16,3 +16,4 @@
 | 14 | [Add Two Numbers](./LeetCode/Medium/Add%20Two%20Numbers) | [LeetCode](https://leetcode.com/problems/add-two-numbers/) | Medium | 30 Oct 2026 | 08:07 pm |
 | 15 | [Remove Linked List Elements](./LeetCode/Easy/Remove%20Linked%20List%20Elements) | [LeetCode](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | 30 Oct 2026 | 09:43 pm |
 | 16 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 30 Oct 2026 | 10:33 pm |
+| 17 | [Ugly Number II](./LeetCode/Medium/Ugly%20Number%20II) | [LeetCode](https://leetcode.com/problems/ugly-number-ii/) | Medium | 31 Oct 2026 | 10:24 pm |

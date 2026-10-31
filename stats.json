@@ -1,12 +1,12 @@
 {
-  "totalSolved": 16,
-  "currentStreak": 1,
+  "totalSolved": 17,
+  "currentStreak": 2,
   "maxStreak": 2,
-  "lastSyncDate": "2026-10-30",
-  "todayCount": 3,
+  "lastSyncDate": "2026-10-31",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 10,
-    "medium": 5,
+    "medium": 6,
     "hard": 0,
     "basic": 1
   },
@@ -26,7 +26,8 @@
     "LeetCode_Missing_Number": true,
     "LeetCode_Add_Two_Numbers": true,
     "LeetCode_Remove_Linked_List_Elements": true,
-    "LeetCode_Merge_Two_Sorted_Lists": true
+    "LeetCode_Merge_Two_Sorted_Lists": true,
+    "LeetCode_Ugly_Number_II": true
   },
   "activityHistory": {
     "2026-09-24": 2,
@@ -37,11 +38,10 @@
     "2026-10-05": 1,
     "2026-10-11": 1,
     "2026-10-28": 2,
-    "2026-10-30": 3
+    "2026-10-30": 3,
+    "2026-10-31": 1
   },
   "todayProblems": [
-    "Add Two Numbers",
-    "Remove Linked List Elements",
-    "Merge Two Sorted Lists"
+    "Ugly Number II"
   ]
 }
