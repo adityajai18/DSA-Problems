@@ -17,3 +17,4 @@
 | 15 | [Remove Linked List Elements](./LeetCode/Easy/Remove%20Linked%20List%20Elements) | [LeetCode](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | 30 Oct 2026 | 09:43 pm |
 | 16 | [Merge Two Sorted Lists](./LeetCode/Easy/Merge%20Two%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 30 Oct 2026 | 10:33 pm |
 | 17 | [Ugly Number II](./LeetCode/Medium/Ugly%20Number%20II) | [LeetCode](https://leetcode.com/problems/ugly-number-ii/) | Medium | 31 Oct 2026 | 10:24 pm |
+| 18 | [Start Coding](./GeeksForGeeks/Basic/Start%20Coding) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/start-coding-1/1?selectedLang=python3) | Basic | 02 Dec 2026 | 07:29 pm |
